@@ -1,12 +1,15 @@
+![I build agentic systems.](assets/banner.png)
+
 # Uwe Jettkant
 
 AI Product Engineering & Full-Stack Web Development (Rostock, remote).
 
 My main hub for case studies, architecture notes, and how I work is **[uwe-jettkant.de](https://uwe-jettkant.de)**.
 
-### Featured Project
+### Featured Projects
 
 - **[strayps](https://github.com/uwejettkant/strayps)** — See every AI coding agent and MCP server on your machine, find the ones left behind, and end them one session at a time ([Case Study](https://uwe-jettkant.de/projekte/strayps))
+- **[gsc-mcp](https://github.com/uwejettkant/gsc-mcp)** — Minimal, strictly read-only local MCP server for Google Search Console ([Lab article](https://uwe-jettkant.de/lab/google-search-console-mcp-server))
 
 ### Case Studies & Writing
 
